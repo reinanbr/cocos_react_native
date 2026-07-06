@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "COCOS",
+    "slug": "cocos",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "scheme": "cocos",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#6B4226" },
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.cocos.solo" },
+    "android": { "adaptiveIcon": { "backgroundColor": "#6B4226" }, "package": "com.cocos.solo" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
